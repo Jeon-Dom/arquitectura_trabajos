@@ -1,0 +1,17 @@
+{
+    "productos": {
+        "PROD01": {
+            "id_producto": "PROD01",
+            "nombre": "Laptop",
+            "precio": 800.0,
+            "cantidad_stock": 4
+        },
+        "PROD02": {
+            "id_producto": "PROD02",
+            "nombre": "Celular",
+            "precio": 300.0,
+            "cantidad_stock": 0
+        }
+    },
+    "caja_total": 920.0
+}
